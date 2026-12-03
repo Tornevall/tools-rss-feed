@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Configure daily Dependabot checks for npm with grouped security updates.
+- Document private vulnerability reporting in SECURITY.md. No runtime, dependency constraints or release versions changed.
+
 ## 0.1.0 - 2026-04-17
 
 - Updated the client to follow the current Tools RSS API contract instead of assuming numeric source IDs everywhere.
